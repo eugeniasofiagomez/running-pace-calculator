@@ -1,0 +1,7 @@
+pace
+*.exe
+*.out
+*.o
+*.dSYM/
+.DS_Store
+.vscode/
