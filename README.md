@@ -28,8 +28,12 @@ No installation required. The web version is built with HTML, CSS, and JavaScrip
 ## Technologies Used
 
 - C++
-- Visual Studio Code
-- Git and GitHub (for version control and publication)
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- GitHub Pages
 
 ## Programming Concepts
 
@@ -42,7 +46,7 @@ No installation required. The web version is built with HTML, CSS, and JavaScrip
 - Input validation
 - Output formatting
 
-## How to Run
+## How to Run the C++ Version
 
 Compile the program:
 
@@ -74,7 +78,8 @@ Race projections assume a constant running pace.
 - Custom race distances
 - Target finish time calculator
 - Training pace recommendations
-- Graphical user interface
+- Running split calculator
+- Dark mode
 
 ## Author
 
