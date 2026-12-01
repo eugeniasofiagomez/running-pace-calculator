@@ -1,11 +1,19 @@
 
 # Running Pace Calculator
 
-A C++ command-line application designed to help runners calculate their average pace, speed, and projected race finish times.
+A running pace calculator designed to help runners calculate their average pace, speed, and projected race finish times. Available as a C++ command-line application and an interactive web application.
 
 ## About the Project
 
 As a marathon runner and Computer Science student, I wanted to combine my passion for running with my interest in software engineering by developing a practical tool for the running community.
+
+## Live Demo
+
+Try the interactive web version of the Running Pace Calculator:
+
+[Launch Running Pace Calculator](https://eugeniasofiagomez.github.io/running-pace-calculator/)
+
+No installation required. The web version is built with HTML, CSS, and JavaScript, based on the original C++ application.
 
 ## Features
 
