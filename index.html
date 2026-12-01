@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running Pace Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <p class="eyebrow">RUNNING TOOLS / 01</p>
+            <h1>Running Pace Calculator</h1>
+            <p class="subtitle">
+                Calculate your pace, speed, and projected race finish times.
+            </p>
+        </header>
+
+        <form id="paceForm">
+
+            <label for="distance">Distance</label>
+
+            <div class="distance-group">
+                <input type="number" id="distance"
+                       placeholder="10" min="0.001"
+                       step="any" required>
+
+                <select id="unit">
+                    <option value="km">Kilometers</option>
+                    <option value="mi">Miles</option>
+                </select>
+            </div>
+
+            <label>Total time</label>
+
+            <div class="time-group">
+
+                <div>
+                    <label for="hours">Hours</label>
+                    <input type="number" id="hours"
+                           value="0" min="0" required>
+                </div>
+
+                <div>
+                    <label for="minutes">Minutes</label>
+                    <input type="number" id="minutes"
+                           value="0" min="0" max="59" required>
+                </div>
+
+                <div>
+                    <label for="seconds">Seconds</label>
+                    <input type="number" id="seconds"
+                           value="0" min="0" max="59" required>
+                </div>
+
+            </div>
+
+            <button type="submit">Calculate Pace</button>
+
+            <p id="error" role="alert"></p>
+
+        </form>
+
+        <section id="results" hidden>
+
+            <h2>Your Results</h2>
+
+            <div class="results-grid">
+
+                <div class="result-card">
+                    <span>Average Pace</span>
+                    <strong id="paceKm"></strong>
+                    <small>min/km</small>
+                </div>
+
+                <div class="result-card">
+                    <span>Average Pace</span>
+                    <strong id="paceMile"></strong>
+                    <small>min/mile</small>
+                </div>
+
+                <div class="result-card">
+                    <span>Average Speed</span>
+                    <strong id="speedKm"></strong>
+                    <small>km/h</small>
+                </div>
+
+                <div class="result-card">
+                    <span>Average Speed</span>
+                    <strong id="speedMile"></strong>
+                    <small>mph</small>
+                </div>
+
+            </div>
+
+            <h2>Race Time Projections</h2>
+
+            <div class="race">
+                <span>5K</span>
+                <strong id="race5k"></strong>
+            </div>
+
+            <div class="race">
+                <span>10K</span>
+                <strong id="race10k"></strong>
+            </div>
+
+            <div class="race">
+                <span>Half Marathon</span>
+                <strong id="raceHalf"></strong>
+            </div>
+
+            <div class="race">
+                <span>Marathon</span>
+                <strong id="raceFull"></strong>
+            </div>
+
+            <p class="note">
+                Projections assume a constant running pace.
+            </p>
+
+        </section>
+
+        <footer>
+            <p>Developed by Eugenia Sofia Gomez</p>
+
+            <a href="https://github.com/eugeniasofiagomez/running-pace-calculator">
+                View Source Code on GitHub
+            </a>
+        </footer>
+
+    </main>
+
+</body>
+</html>
